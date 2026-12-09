@@ -5,6 +5,7 @@
  */
 
 $image_ids = get_sub_field('images');
+$background = get_sub_field('background') ?: 'brown';
 
 if (!is_array($image_ids) || empty($image_ids)) {
   $image_ids = [];
@@ -14,7 +15,7 @@ if (!is_array($image_ids) || empty($image_ids)) {
 }
 ?>
 
-<div class="images__grid">
+<div class="images__grid<?php echo $background === 'brown' ? ' images__grid--brown' : ''; ?>">
   <?php foreach (array_slice($image_ids, 0, 4) as $image): ?>
     <figure class="images__item">
       <?php if (is_numeric($image)): ?>

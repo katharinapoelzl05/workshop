@@ -321,7 +321,11 @@
   gap: 40px;
   align-items: center;
   justify-content: center;
-  padding: 0 60px;
+  padding: 40px 60px;
+}
+
+.images__grid--brown {
+  background: #4c3525;
 }
 
 .images__item {

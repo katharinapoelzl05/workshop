@@ -1520,6 +1520,37 @@
                             "insert": "append",
                             "allow_in_bindings": 1,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_images_background",
+                            "label": "Hintergrund",
+                            "name": "background",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "none": "Transparent",
+                                "brown": "Braun"
+                            },
+                            "default_value": "brown",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0,
+                            "allow_custom": 0,
+                            "search_placeholder": ""
                         }
                     ],
                     "min": "",
@@ -2422,5 +2453,5 @@
             "json"
         ]
     },
-    "modified": 1795554219
+    "modified": 1796805540
 }
