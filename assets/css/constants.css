@@ -11,7 +11,7 @@
 
 :root {
     --theme-font-body: "Josefin Sans", sans-serif;
-    --theme-font-heading: "Parisienne", cursive;
+    --theme-font-heading: "Parisienne", "Arial", cursive;
 }
 
 body {

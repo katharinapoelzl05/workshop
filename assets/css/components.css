@@ -594,7 +594,7 @@
 .about-us__title {
   margin: 0 0 12px;
   color: inherit;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--theme-font-heading);
   font-size: 48px;
   font-style: italic;
   font-weight: 400;
@@ -604,7 +604,6 @@
 
 .about-us__body {
   color: inherit;
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.4;
