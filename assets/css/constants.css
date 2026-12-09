@@ -8,3 +8,16 @@
   --theme-color-secondary: #1f2020;
   --theme-transition: all 0.3s ease-in-out;
 }
+
+:root {
+    --theme-font-body: "Josefin Sans", sans-serif;
+    --theme-font-heading: "Parisienne", cursive;
+}
+
+body {
+    font-family: var(--theme-font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--theme-font-heading);
+}
