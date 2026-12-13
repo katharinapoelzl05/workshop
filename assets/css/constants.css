@@ -42,20 +42,3 @@ h6 {
     font-family: var(--theme-font-heading) !important;
 }
 
-/* Gallery Section */
-.gallery-section {
-    padding: 40px 4%;
-}
-
-/* Gallery Heading */
-.gallery-section h2 {
-    margin-top: 0;
-    margin-bottom: 45px;
-    text-align: center;
-}
-
-/* Gallery Images */
-.gallery-section img {
-    display: block;
-    width: 100%;
-}
