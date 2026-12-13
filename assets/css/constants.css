@@ -1,23 +1,61 @@
-/*
- * Constants
- *
- * Keep colors and reusable theme values here.
+
+
+/*ChatGPT
+ /*
+ * Global Typography
  */
-:root {
-  --theme-color-primary: rgb(246, 125, 222);
-  --theme-color-secondary: #1f2020;
-  --theme-transition: all 0.3s ease-in-out;
-}
 
 :root {
     --theme-font-body: "Josefin Sans", sans-serif;
-    --theme-font-heading: "Parisienne", "Arial", cursive;
+    --theme-font-heading: "Parisienne", cursive;
 }
 
-body {
-    font-family: var(--theme-font-body);
+/* Global body typography */
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family: var(--theme-font-body) !important;
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: var(--theme-font-heading);
+/* All text elements */
+p,
+span,
+a,
+li,
+label,
+strong,
+em,
+blockquote {
+    font-family: var(--theme-font-body) !important;
+}
+
+/* All headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--theme-font-heading) !important;
+}
+
+/* Gallery Section */
+.gallery-section {
+    padding: 40px 4%;
+}
+
+/* Gallery Heading */
+.gallery-section h2 {
+    margin-top: 0;
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+/* Gallery Images */
+.gallery-section img {
+    display: block;
+    width: 100%;
 }
