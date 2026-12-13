@@ -14,7 +14,7 @@ header {
   padding: 1rem;
 }
 
-/*
+
 @media (min-width: 767px) {
   header {
     position: relative;
@@ -37,4 +37,3 @@ header {
     width: min(100%, 283px);
   }
 }
-*/ 
