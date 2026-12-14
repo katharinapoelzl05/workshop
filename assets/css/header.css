@@ -28,12 +28,12 @@ header {
 
 .site-logo {
   display: block;
-  width: 120px;
+  width: 80px;
   height: auto;
 }
 
 @media (min-width: 767px) {
   .site-logo {
-    width: 180px;
+    width: 140px;
   }
 }
