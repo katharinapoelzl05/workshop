@@ -61,11 +61,11 @@ footer .footer-content {
     gap: 0;
   }
 }
-/*
+
 .footer-logo img {
   filter: brightness(0) invert(1);
 }
-*/ 
+
 
 .footer-text {
   color: inherit;
